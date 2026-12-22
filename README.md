@@ -62,3 +62,4 @@ Set the Effect Rack's global mix to a conservative default and automate it upwar
 Soundtoys and the names of its individual plugins are trademarks of Soundtoys, Inc. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Feature names and behavior may differ between versions.
 
 <!-- m:abe233cefd -->
+
